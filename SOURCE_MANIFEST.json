@@ -1,0 +1,361 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 83,
+      "sha256": "cb87c0d76d0535a50bd087d50108c402b80aacd5d1e98775cbf4be7a80984ebc"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3338,
+      "sha256": "51db04f1d3bf94173d7c3139094c3aa33f083fad9fad7f9ebd247a85ebde32ab"
+    },
+    {
+      "path": "experiments/honeycomb_boundary.py",
+      "bytes": 18918,
+      "sha256": "7d4f24a988c13b78fd9f491579ba256b484e23ee0cd080136feb147181f5b811"
+    },
+    {
+      "path": "experiments/honeycomb_curved_sheets.py",
+      "bytes": 10308,
+      "sha256": "542c42104035870ed41061cbb889c112958e7a64ab349b8574ac954e6fa3a913"
+    },
+    {
+      "path": "experiments/honeycomb_holes.py",
+      "bytes": 19735,
+      "sha256": "71ef53c8af17b4a8d9721bb565c36a693bcd1aa9ab45ef77a36849942c05f554"
+    },
+    {
+      "path": "experiments/honeycomb_layout.py",
+      "bytes": 22419,
+      "sha256": "d916488ab8586b6c3ee093e09b40f66b0bcbea904e78bf70280a9530af5e8646"
+    },
+    {
+      "path": "experiments/honeycomb_normal_walls.py",
+      "bytes": 15839,
+      "sha256": "af2738122131a29f1f2cf2020245d2514b830c6e5181bd59bf9117940ecf6f0e"
+    },
+    {
+      "path": "experiments/honeycomb_sheets.py",
+      "bytes": 5047,
+      "sha256": "d86b8ef863cae72045b6bdc4b4b6ecbe83647607f64b177bf81be1d26dad8aca"
+    },
+    {
+      "path": "experiments/honeycomb_surface.py",
+      "bytes": 16969,
+      "sha256": "f88ed707e1c2ae0286bf85f9c8c920b65e7e5db849ec875ef4a02f317c4a4e2b"
+    },
+    {
+      "path": "experiments/part_faces.py",
+      "bytes": 5046,
+      "sha256": "b051323b66bbadcedf02ec0dbef09e1a1613480d6af9a890ce5ceb22f14438bd"
+    },
+    {
+      "path": "experiments/part_rib_fillets.py",
+      "bytes": 7645,
+      "sha256": "8d73088901a84a5fb580fead0b7bdc88021eb5d897ba90a8dd86d447d3bf58d0",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "experiments/part_rib_hole_rings_curved.py",
+      "bytes": 11902,
+      "sha256": "2408ff4087ae1805290b4d12219d9f3215d0794665e6a3f05f1f3d4dcb2098ce",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "experiments/part_rib_holes.py",
+      "bytes": 34177,
+      "sha256": "efd03bc2a13f68407cdf1b7ae8ed9f09dbe377dae3140c9d517bb0081c39a8d2",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "experiments/part_ribs.py",
+      "bytes": 93039,
+      "sha256": "1319fc4c05a02ae4d1c9d5ce11b5985494248b11621f822d846637afa677b5bd",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "experiments/part_ribs_curved.py",
+      "bytes": 95817,
+      "sha256": "a12bdad28f5a14b5b4ea7bbebd536e6026ff7e23d1c0483b7a903e6631956069",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "experiments/part_ribs_drag.py",
+      "bytes": 2390,
+      "sha256": "514b94431caca78b01f5d9df816b7e9824fab700493bf60cd5848009073d0a8c",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "experiments/part_ribs_paths.py",
+      "bytes": 27552,
+      "sha256": "9699c7af2107098ebf820962ddc89a6256e5a8576e313956eed95a5de41b084f",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "experiments/part_ribs_regions.py",
+      "bytes": 34119,
+      "sha256": "a43d3690e4c7162d50553a7a3f43f05a737037c0fc2481f1345b4025174fe05f",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "experiments/part_ribs_surface_paths.py",
+      "bytes": 39286,
+      "sha256": "9a70bf026dc01deca6f2114f0369a531956833daf8ec08d93bc4dd337cc38185",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "experiments/part_ribs_zones.py",
+      "bytes": 19995,
+      "sha256": "1064c1bf3385e3a2966094f3b17e618864b66ffa6d861e31381ca4ece389903e",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "experiments/part_ribs_zones_curved.py",
+      "bytes": 19729,
+      "sha256": "01646d11e527a699135c6adf852bc5fc61d4725748afaaff244a2f47c082e9a8",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "grasshopper/rib_generator_component.py",
+      "bytes": 2199,
+      "sha256": "edb8aa3a0830add4081409f71e6b666c436d27fead7e45a8eaab8075262a2c58"
+    },
+    {
+      "path": "python/curved_rib_intent.py",
+      "bytes": 5093,
+      "sha256": "14e1b16258986e7664a3bda77966dc8b24dcede0665dcbd05e734ab1c63aece0",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "python/curved_rib_rhino_backend.py",
+      "bytes": 43756,
+      "sha256": "5802a761dc9fb57e6045615a0ce4dd51164fe43df72e32d02ae5c2f8e5e1535e"
+    },
+    {
+      "path": "python/geometry.py",
+      "bytes": 3698,
+      "sha256": "4e5c2739440be08353c33823a7a137f2e718ee4074db33e2569599ad4c9fab4d"
+    },
+    {
+      "path": "python/main.py",
+      "bytes": 2600,
+      "sha256": "04ecfc6e7722cbb92723536f9a4f5006e7a4742677c6325c00d85d6fe8d217d6"
+    },
+    {
+      "path": "python/rhino_document.py",
+      "bytes": 2311,
+      "sha256": "4917574cb58c1385d2a4dd4fec82e87ddcf936cd69c94c9e257a27c35ce46542"
+    },
+    {
+      "path": "python/rhino_geometry_backend.py",
+      "bytes": 8374,
+      "sha256": "ef61ef6aa0ca038980bbc6c69206763eca4bd363a291f6f3a6860c29c1bfd2c6"
+    },
+    {
+      "path": "python/rhino_monolithic_rib_host.py",
+      "bytes": 49602,
+      "sha256": "a3646fae2d76697e780e363ba03da07c778071583c4f1464631f63927ae56b78"
+    },
+    {
+      "path": "python/rhino_surface_adapter.py",
+      "bytes": 7498,
+      "sha256": "0f6d1625b2c44b05ae8dd67655cd78b67729f91d7f53ede5bdd02e81f01cef5f"
+    },
+    {
+      "path": "python/rib.py",
+      "bytes": 4335,
+      "sha256": "9164270d5bcf631dae8ba08606ede5d7c7811913c9d70baeb01410cde8252758"
+    },
+    {
+      "path": "python/rib_local_frame.py",
+      "bytes": 5126,
+      "sha256": "45f00ae49a3b3d0fc6ded30da834df936ce2242b2762c74091182e4635099260"
+    },
+    {
+      "path": "python/rib_semantic_identity.py",
+      "bytes": 656,
+      "sha256": "69d1f9855730399608c379137308712faf353818a9833266e57070a4c58ed726"
+    },
+    {
+      "path": "python/surface.py",
+      "bytes": 1234,
+      "sha256": "fb52812278289b99a62af8e24911c0c0dea0c464512be90e885feb4437f9c82a"
+    },
+    {
+      "path": "python/surface_differential.py",
+      "bytes": 535,
+      "sha256": "e70a62262387b380469883412b3a4135e09560f003dafd02e893fd9bcf5cb06d"
+    },
+    {
+      "path": "python/surface_rib_path.py",
+      "bytes": 7525,
+      "sha256": "85c1bb87c9b341fbb433444135b716a2dc7b6a2088bf71384137dff28bf4a5a5"
+    },
+    {
+      "path": "tests/test_centerlines.py",
+      "bytes": 2838,
+      "sha256": "90e1542fdce46dec0a990fad2c773200593f1869526130d7a396a9a2de52804d"
+    },
+    {
+      "path": "tests/test_curved_rib_intent.py",
+      "bytes": 10740,
+      "sha256": "72fa11b16ddea9299a869dc7aa2eca570b11e133b6e0ed851f4c56bfc8bfa29b"
+    },
+    {
+      "path": "tests/test_curved_rib_rhino_backend.py",
+      "bytes": 33886,
+      "sha256": "77bab9d4b37503f084b5715fe12e8c4a9ecc9347a1724613304493f1f004800b",
+      "local_acceptance_test_omitted": true
+    },
+    {
+      "path": "tests/test_geometry_backend.py",
+      "bytes": 5547,
+      "sha256": "f072e82076cb95cfd2c1eb870b8d010ff3c39e61ab994613cbaad58d6737cab1"
+    },
+    {
+      "path": "tests/test_honeycomb_boundary.py",
+      "bytes": 3814,
+      "sha256": "a36c516d467795a2bde4a8989e4638639b0a0ebc223f69372a28e5411f769fce"
+    },
+    {
+      "path": "tests/test_honeycomb_holes.py",
+      "bytes": 2927,
+      "sha256": "6ae4e889f63afc186b26673a343904cd90b870d09f518ed00440e694add8998a"
+    },
+    {
+      "path": "tests/test_honeycomb_layout.py",
+      "bytes": 7405,
+      "sha256": "5d59f2fb5813f17954033de640cda21a03f7a9baecffc34c0676cbbd7dc39774"
+    },
+    {
+      "path": "tests/test_honeycomb_sheets.py",
+      "bytes": 2940,
+      "sha256": "8ba91cda05997e474e916f15c43486d89b045066825e72680e7b08756eb61745"
+    },
+    {
+      "path": "tests/test_part_rib_fillets.py",
+      "bytes": 2399,
+      "sha256": "ec27b24d8e9fabf533f2b227f960909a95db279892857ccdab5ed560523310ec"
+    },
+    {
+      "path": "tests/test_part_rib_holes.py",
+      "bytes": 9462,
+      "sha256": "5d53cabeea321d43a99a4deb8586a97382b3e4d36f2d2f2b550c15ac69416edf",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "tests/test_part_ribs.py",
+      "bytes": 9638,
+      "sha256": "f4316f49f43fca8906085059b7f466ef45aeffb1ddc2f9b9d0115bb0db0a3b94"
+    },
+    {
+      "path": "tests/test_part_ribs_curved.py",
+      "bytes": 20889,
+      "sha256": "f2d75f94139416b802f589c42785ea3884a866453dc2a73d1e799221e9fec758",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "tests/test_part_ribs_curved_crossings.py",
+      "bytes": 4792,
+      "sha256": "e0722e5489e597654f27c23f1a5e3ffdf4b611a0d4b677571e0da7c330bba1e1"
+    },
+    {
+      "path": "tests/test_part_ribs_drag.py",
+      "bytes": 2141,
+      "sha256": "54d00adad6469913b74b8bb544fc76b9eb22e1647716800c3c10382236658c17",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "tests/test_part_ribs_general.py",
+      "bytes": 4746,
+      "sha256": "a69c6548d7db6164bed110fb5b022f2f289a0746afb87ee46077099c91213eef",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "tests/test_part_ribs_material_probes.py",
+      "bytes": 1019,
+      "sha256": "bb539a7d05f7fb672ca6fb4503ee416e03ede4a58b85ff488f8945c2dc805218",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "tests/test_part_ribs_paths.py",
+      "bytes": 2255,
+      "sha256": "8f3974b666d6d9d1915bda30fb09db92cf482531b70275036adeadbfdabf2513"
+    },
+    {
+      "path": "tests/test_part_ribs_regions.py",
+      "bytes": 4355,
+      "sha256": "dbbb482b43dca45b5f49a1c6f2f2ae6c7493591462fe05409dbd15043d9b38a0",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "tests/test_part_ribs_section_nudge.py",
+      "bytes": 2686,
+      "sha256": "84fceeb01d82264be673474a64c59427eb06ed9bc89c453a3c582cf5ba5cc255",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "tests/test_part_ribs_surface_paths.py",
+      "bytes": 7530,
+      "sha256": "a4c3db38162dca7f2a580640dd47c788b9d360b16e22e5c8a52709d7e8976704",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "tests/test_part_ribs_union_retry.py",
+      "bytes": 3644,
+      "sha256": "df030ca6b9af0b662147a620264a4ea2e9953a5a0e57d676bdff0c2d58d0c912",
+      "internal_notes_omitted": true
+    },
+    {
+      "path": "tests/test_part_ribs_zones_curved.py",
+      "bytes": 4437,
+      "sha256": "4e6b0b2d590405abeeb3fe65809ed2ef88c9cbfa85a2f7c467bb1fb9097cf858"
+    },
+    {
+      "path": "tests/test_rhino_geometry_backend.py",
+      "bytes": 13162,
+      "sha256": "25a699c95f7f5f207a51e7e7cb2d45a93baa4e96b3760ca9b97e0f78cac53e65"
+    },
+    {
+      "path": "tests/test_rhino_surface_adapter.py",
+      "bytes": 10800,
+      "sha256": "7de2aa66eee6e452b723e61d45a717697a5bf9aa7c5ba4fd22b1e48f72b4c9af"
+    },
+    {
+      "path": "tests/test_rib_definitions.py",
+      "bytes": 3553,
+      "sha256": "f7bd8bc83637b02538c7ffabdae8e98d342ad0012419584e84ee9dbf649faaab"
+    },
+    {
+      "path": "tests/test_rib_local_frame.py",
+      "bytes": 8347,
+      "sha256": "5b48e09f324e7eb5e3b98a5ada09dc0a5cd7cde7c6d86174cf65158d846369e5"
+    },
+    {
+      "path": "tests/test_surface.py",
+      "bytes": 2268,
+      "sha256": "b6196c75d3d26eb4601bf0093de4d74f3c0450335b01130304dd06cf190de214"
+    },
+    {
+      "path": "tests/test_surface_differential.py",
+      "bytes": 944,
+      "sha256": "4d1020f143040851f2484db7492b86d1411309830090d11a2ad5e53ac88d9a4a"
+    },
+    {
+      "path": "tests/test_surface_rib_path.py",
+      "bytes": 11273,
+      "sha256": "514873799e5571b501df0b4714877e57671603a0668660c12e1c4c09ba68f91d"
+    },
+    {
+      "path": "tests/test_v02_e2e.py",
+      "bytes": 6413,
+      "sha256": "6025a65b1705be4d523eadcc5edfd678c0a89da2c694556c14a3e425d58a758d"
+    },
+    {
+      "path": "tests/test_v02_flat.py",
+      "bytes": 3415,
+      "sha256": "fa5cdd814b9d34f92d3e29f85c1cd89f78ba210dacab9b8030b341cede34f152"
+    }
+  ]
+}
