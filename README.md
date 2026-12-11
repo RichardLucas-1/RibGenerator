@@ -2,6 +2,17 @@
 
 RibGenerator is a Python and Rhino 8 toolkit for generating stiffening ribs on planar and curved geometry. It includes a flat U/V rib generator, solid rib geometry for Brep faces, and geometry utilities for honeycomb cell layouts.
 
+## Geometry examples
+
+![Curved gray panel with an orange rib grid and a straight blue rib](docs/images/wave-panel-ribs.png)
+
+*Solid rib grid on a synthetic wave-shaped panel. The blue rib has a straight top and crosses the regular ribs.*
+
+| Elliptical lightening holes | Hexagonal honeycomb core |
+| --- | --- |
+| ![Flat plate with intersecting ribs and elliptical holes](docs/images/elliptical-lightening-holes.png) | ![Hexagonal cell walls on a rectangular lower face sheet](docs/images/hexagonal-honeycomb.png) |
+| The holes are distributed along the rib webs of a flat plate. | The upper face sheet is hidden to show the cell walls. |
+
 ## Quick start in Grasshopper
 
 1. Clone or download this repository. Open **Rhino 8** and start Grasshopper.

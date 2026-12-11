@@ -7,8 +7,23 @@
     },
     {
       "path": "README.md",
-      "bytes": 3338,
-      "sha256": "51db04f1d3bf94173d7c3139094c3aa33f083fad9fad7f9ebd247a85ebde32ab"
+      "bytes": 3978,
+      "sha256": "f995483268ae424bead251c6700b1ea2d03ff2aa01d60af944e20e6f77d3a6c4"
+    },
+    {
+      "path": "docs/images/elliptical-lightening-holes.png",
+      "bytes": 254821,
+      "sha256": "d5bbcde146e5c2fd5afce30a983aa729c9b3c665cfb78480bac7a2aa4ad9667b"
+    },
+    {
+      "path": "docs/images/hexagonal-honeycomb.png",
+      "bytes": 147739,
+      "sha256": "f35fdbf9170e86ab4cb739f55a74db99b5e4b5d823f932b7de6af2ea9f813c78"
+    },
+    {
+      "path": "docs/images/wave-panel-ribs.png",
+      "bytes": 160384,
+      "sha256": "cb4d42d5a5fcc2be2eb99353b94c6953dc1016fdd76650b43c83abd4af23a802"
     },
     {
       "path": "experiments/honeycomb_boundary.py",
